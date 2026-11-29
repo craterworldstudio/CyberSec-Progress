@@ -1,4 +1,4 @@
-# 🛠️ Security Tools Lab (`sec-lab`)
+# 🛠️ CyberSec-Tools
 
 > A personal collection of security tools, network audit utilities, and protocol experiments built from first principles for learning and hands-on understanding.
 
@@ -37,8 +37,8 @@ This repository serves as an open lab notebook documenting custom-built tools, t
 
 ### 1. Setup Environment
 ```bash
-git clone <YOUR_REPO_URL>
-cd <REPO_NAME>
+git clone https://github.com/craterworldstudio/CyberSec-Tools.git
+cd CyberSec-Tools
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
