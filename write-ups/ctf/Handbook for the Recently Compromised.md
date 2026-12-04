@@ -412,7 +412,7 @@ Running,
 echo 'VEhNe3RIM19HaDBzdF93MXRIX1RoM19NMDVUfQ==' | base64 -d
 ```
 
-Gives the Final flag: `THM{tH3_Gh0st_w1tH_Th3_M05T}`!
+Gives the Final flag: `DO IT YOURSELF`!
 
 #### Proposed Attack Timeline
 
